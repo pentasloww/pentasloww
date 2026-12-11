@@ -55,9 +55,9 @@ Planned features:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pentasloww&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pentasloww&theme=tokyonight"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pentasloww&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pentasloww&theme=tokyonight"/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=pentasloww&theme=tokyonight&hide_border=true"/>
 
@@ -67,7 +67,11 @@ Planned features:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pentasloww&theme=tokyo-night&hide_border=true"/>
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pentasloww&theme=tokyonight"/>
+
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pentasloww&theme=tokyonight"/>
+
+<img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pentasloww&theme=tokyonight&utcOffset=2"/>
 
 </div>
 
