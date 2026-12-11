@@ -1,44 +1,27 @@
 
 <div align="center">
 
-# 「 P E N T A S L O W W 」
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101016,100:39215C&height=160&text=Yaroslav%20Herasymenko&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Java%20%2F%20Backend%20Development&descSize=17&descAlignY=70"/>
 
-### Yaroslav Herasymenko
-
-`JAVA DEVELOPER` • `BACKEND` • `COMPUTER SCIENCE`
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&height=60&lines=Hello%2C+World!;Java+%26+Backend+Developer;Turning+Ideas+Into+Code;Code.+Learn.+Evolve.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&height=50&lines=Hello%2C+World!;Java+%26+Backend+Development;Turning+Ideas+Into+Code;Rearm%2C+Rampage%2C+Rearm.)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=pentasloww&color=blueviolet&style=for-the-badge)
-[![GitHub followers](https://img.shields.io/github/followers/pentasloww?style=for-the-badge&color=8B5CF6&logo=github)](https://github.com/pentasloww?tab=followers)
+[![Followers](https://img.shields.io/github/followers/pentasloww?style=for-the-badge&color=8B5CF6&logo=github)](https://github.com/pentasloww?tab=followers)
 
 </div>
 
----
+## About Me
 
-## 👨‍💻 About Me
+I'm a second-year Computer Science student from Ukraine, focused on Java and backend development.
 
-```java
-public class Developer {
-    String name = "Yaroslav Herasymenko";
-    String username = "pentasloww";
-    String location = "Ukraine";
-    String education = "Computer Science";
-    String focus = "Java & Backend Development";
-    String currentProject = "SurveyHub";
+Currently building **SurveyHub**, exploring Python and improving my software engineering skills.
 
-    boolean alwaysLearning = true;
-}
-```
+- Backend development and databases
+- Algorithms and data structures
+- Web application development
+- Object-oriented programming
 
-- 🎓 Second-year Computer Science student
-- ☕ Learning Java and Backend Development
-- 🐍 Exploring Python
-- 🌱 Improving my software engineering skills
-- 🚀 Currently developing **SurveyHub**
-- 💻 Interested in databases, algorithms and web development
-
-## ⚡ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -52,15 +35,16 @@ public class Developer {
 
 </div>
 
-## 🚀 Featured Project
+## Featured Project
 
-### 📊 SurveyHub
+### SurveyHub
 
 An online survey platform built with Java, PostgreSQL and a lightweight HTTP server.
 
 ![Java](https://img.shields.io/badge/Java-21-8B5CF6?style=flat-square&logo=openjdk)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-8B5CF6?style=flat-square&logo=postgresql)
 ![Maven](https://img.shields.io/badge/Maven-Build-8B5CF6?style=flat-square&logo=apachemaven)
+![Status](https://img.shields.io/badge/Status-In_Development-8B5CF6?style=flat-square)
 
 **Planned features:**
 
@@ -70,11 +54,9 @@ An online survey platform built with Java, PostgreSQL and a lightweight HTTP ser
 - Results and analytics
 - CSV export
 
-**Status:** Under active development.
+[![Repository](https://img.shields.io/badge/Explore_SurveyHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pentasloww/SurveyHub)
 
-[![Repository](https://img.shields.io/badge/View_Repository-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pentasloww/SurveyHub)
-
-## 📈 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -86,7 +68,7 @@ An online survey platform built with Java, PostgreSQL and a lightweight HTTP ser
 
 </div>
 
-## 📊 Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
@@ -106,9 +88,9 @@ An online survey platform built with Java, PostgreSQL and a lightweight HTTP ser
 
 *"Comparing yourself to others leads to weakness and prevents growth."*
 
-<img src="./sukuna.gif" width="500" alt="Ryomen Sukuna"/>
+<img src="https://raw.githubusercontent.com/pentasloww/pentasloww/main/sukuna.gif" width="500" alt="Ryomen Sukuna"/>
 
-### REARM. RAMPAGE. REARM.
+### Rearm, Rampage, Rearm.
 
 `pentasloww © 2026`
 
