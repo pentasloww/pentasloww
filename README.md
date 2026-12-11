@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101016,100:39215C&height=160&text=Yaroslav%20Herasymenko&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Java%20%2F%20Backend%20Development&descSize=17&descAlignY=70"/>
+<img src="./profile-banner.svg" width="100%" alt="Yaroslav Herasymenko | pentasloww"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&height=50&lines=Hello%2C+World!;Java+%26+Backend+Development;Turning+Ideas+Into+Code;Rearm%2C+Rampage%2C+Rearm.)](https://git.io/typing-svg)
 
@@ -88,7 +88,7 @@ An online survey platform built with Java, PostgreSQL and a lightweight HTTP ser
 
 *"Comparing yourself to others leads to weakness and prevents growth."*
 
-<img src="https://raw.githubusercontent.com/pentasloww/pentasloww/main/sukuna.gif" width="500" alt="Ryomen Sukuna"/>
+<img src="https://github.com/pentasloww/pentasloww/blob/main/sukuna.gif?raw=true" width="500" alt="Ryomen Sukuna"/>
 
 ### Rearm, Rampage, Rearm.
 
