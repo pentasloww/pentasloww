@@ -13,6 +13,7 @@
 
 - 🎓 Second-year Computer Science student
 - ☕ Learning Java and Backend Development
+- 🐍 Exploring Python
 - 🌱 Improving my skills in software engineering
 - 🚀 Currently working on **SurveyHub**
 - 💻 Interested in databases, algorithms and web development
@@ -24,11 +25,11 @@
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=light"/>
 
 ### Databases & Tools
 
-<img src="https://skillicons.dev/icons?i=postgres,maven,git,github,idea,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=postgres,maven,git,github,idea,vscode&theme=light"/>
 
 </div>
 
@@ -38,8 +39,10 @@
 
 An online survey platform built with Java, PostgreSQL and a lightweight HTTP server.
 
+Planned features:
+
 - Survey creation and management
-- User authentication
+- User registration and authentication
 - Anonymous survey responses
 - Results and analytics
 - CSV export
@@ -72,9 +75,9 @@ An online survey platform built with Java, PostgreSQL and a lightweight HTTP ser
 
 <div align="center">
 
-### 💭 Developer Mindset
+### ⛩️ Developer Mindset
 
-*"Every line of code is a step forward."*
+*"Comparing yourself to others leads to weakness and prevents growth."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8B5CF6&height=120&section=footer"/>
 
